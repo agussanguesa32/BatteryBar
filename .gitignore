@@ -1,0 +1,5 @@
+bin/
+obj/
+dist/
+*.png
+!docs/*.png
